@@ -3,10 +3,16 @@
 ## Objective
 To design, simulate, and analyze the DC operating point (Q-point) of an **N-Channel MOSFET (NMOSFET) Voltage Feedback Bias** circuit using LTspice.
 
+## Circuit Schematic
+![NMOSFET Voltage Feedback Bias Circuit](./nmosfet%20voltage%20feedback%20bias.png)
+
+## Operating Point (.op) Simulation Results
+![NMOSFET Voltage Feedback Bias Operating Point](./nmosfet%20voltage%20feedback%20bias%20operating%20point.png)
+
 ## Repository Contents
 * **`EXP 4 MOSFET - VOLTAGE FEEDBACK BIAS.asc`**: LTspice circuit schematic file.
-* **`nmosfet voltage feedback bias operating point....`**: Operating point (`.op`) simulation output/results.
-* **`nmosfet voltage feedback bias.png`**: Screenshot of the circuit schematic and simulation setup.
+* **`nmosfet voltage feedback bias.png`**: Screenshot of the circuit schematic.
+* **`nmosfet voltage feedback bias operating point.png`**: Screenshot of the DC operating point (`.op`) simulation output.
 
 ## Circuit Overview
 In a **voltage feedback bias** configuration, a feedback resistor (R<sub>G</sub>) is connected between the drain and the gate of the N-MOSFET:
