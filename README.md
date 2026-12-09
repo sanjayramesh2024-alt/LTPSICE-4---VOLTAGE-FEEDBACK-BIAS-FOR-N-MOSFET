@@ -27,8 +27,17 @@ In a **voltage feedback bias** configuration, a feedback resistor (R<sub>G</sub>
 4. View the node voltages and branch currents to verify the Q-point (I<sub>D</sub> and V<sub>DS</sub>).
 
 ## Results Summary
-*(Optional: Fill in your simulated values below)*
-* **Supply Voltage (V<sub>DD</sub>):** `... V`
-* **Drain Current (I<sub>D</sub>):** `... mA`
-* **Gate-to-Source Voltage (V<sub>GS</sub>):** `... V`
-* **Drain-to-Source Voltage (V<sub>DS</sub>):** `... V`
+
+### Node Voltages
+* **V(n001) (Supply Voltage V<sub>DD</sub>):** `24 V`
+* **V(n002):** `24 V`
+* **V(n003):** `3.60 mV` (`0.00359946 V`)
+
+### Branch & Device Currents
+* **Drain Current I<sub>d</sub>(M1):** `10.97 nA` (`1.09736e-08 A`)
+* **Gate Current I<sub>g</sub>(M1):** `-3.65 nA` (`-3.65391e-09 A`)
+* **Source Current I<sub>s</sub>(M1):** `-7.32 nA` (`-7.31972e-09 A`)
+* **I(R1):** `7.34 nA` (`7.3427e-09 A`)
+* **I(R2):** `239.96 µA` (`0.000239964 A`)
+* **I(R3):** `239.96 µA` (`0.000239964 A`)
+* **Supply Current I(V1):** `-239.97 µA` (`-0.000239971 A`)
